@@ -5,8 +5,8 @@ const proyectos = [
         tecnologias: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Java', 'Spring Boot', 'Python', 'Supabase'],
         descripcion: 'FROZEN es una aplicación web desarrollada para gestionar y optimizar los procesos de producción de una PyME de frutas y hortalizas. Permite administrar materias primas, planificar órdenes de producción, realizar el seguimiento de sus etapas y consultar indicadores para facilitar la toma de decisiones.',
         imagenes: [
-            { src: '/images/carruselProyectos/inicioFrz.png', alt: 'Pantalla de inicio de Frozen' },
             { src: '/images/carruselProyectos/pantallaPrincipalFrz.png', alt: 'Pantalla Principal Frozen' },
+            { src: '/images/carruselProyectos/inicioFrz.png', alt: 'Pantalla de inicio de Frozen' },
             { src: '/images/carruselProyectos/1frz.png', alt: 'Pantalla  Frozen' },
             { src: '/images/carruselProyectos/stockFrz.png', alt: 'Stock Frozen' }
         ],
@@ -30,15 +30,15 @@ const proyectos = [
         repositorio: 'https://github.com/MelinaBelenGomez/SimulacionEmpresaEnvios_Amazing_JAVA',
     },
 
-            {
+    {
         id: '2048',
         titulo: 'Juego 2048',
         tecnologias: ['Java', 'Java Swing', 'WindowBuilder'],
         descripcion: 'Juego de lógica 2048 desarrollado en Java, aplicando Programación Orientada a Objetos (POO) e interfaz gráfica con Swing. Implementa una cuadrícula interactiva de 4×4, movimientos mediante teclado, combinación de fichas, cálculo de puntuaciones y controles para reiniciar o deshacer movimientos.',
         imagenes: [
+            { src: '/images/carruselProyectos/2048Juego2.png', alt: '2048 Juego2' },
             { src: '/images/carruselProyectos/2048Inicio.png', alt: '2048 Inicio' },
             { src: '/images/carruselProyectos/2048Juego.png', alt: '2048 Juego' },
-            { src: '/images/carruselProyectos/2048Juego2.png', alt: '2048 Juego2' },
             { src: '/images/carruselProyectos/2048win.png', alt: '2048 Win' },
             { src: '/images/carruselProyectos/2048Lose.png', alt: '2048 Lose' }
         ],
@@ -66,7 +66,7 @@ const proyectos = [
     },
 
 
-        {
+    {
         id: 'ahorcado',
         titulo: 'Juego Ahorcado (Assembler)',
         tecnologias: ['Assembly ARM', 'Linux', 'Git', 'GitHub'],

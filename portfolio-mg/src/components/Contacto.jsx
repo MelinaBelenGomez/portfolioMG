@@ -8,73 +8,91 @@ function Contacto() {
     const [error, setError] = useState(false)
 
     function copiarMail() {
-        navigator.clipboard.writeText('melinabelengomez@gmail.com')
+        // el mail está codificado para que no lo lean los bots; atob lo decodifica
+        navigator.clipboard.writeText(atob('bWVsaW5hYmVsZW5nb21lekBnbWFpbC5jb20='))
         setCopiado(true)
         setTimeout(() => setCopiado(false), 2000)
     }
-async function enviarMail(e) {
-    e.preventDefault()
-    const formulario = e.target
+    async function enviarMail(e) {
+        e.preventDefault()
+        const formulario = e.target
 
-    try {
-        const respuesta = await fetch('https://formspree.io/f/xkjreygy', {
-            method: 'POST',
-            body: new FormData(formulario),
-            headers: { Accept: 'application/json' }
-        })
+        try {
+            const respuesta = await fetch('https://formspree.io/f/xkjreygy', {
+                method: 'POST',
+                body: new FormData(formulario),
+                headers: { Accept: 'application/json' }
+            })
 
-        if (respuesta.ok) {
-            formulario.reset()
-            setEnviado(true)
-            setTimeout(() => setEnviado(false), 3000)
-        } else {
+            if (respuesta.ok) {
+                formulario.reset()
+                setEnviado(true)
+                setTimeout(() => setEnviado(false), 3000)
+            } else {
+                setError(true)
+                setTimeout(() => setError(false), 3000)
+            }
+        } catch {
             setError(true)
             setTimeout(() => setError(false), 3000)
         }
-    } catch {
-        setError(true)
-        setTimeout(() => setError(false), 3000)
     }
-}
 
     return (
         <section id="contacto" className="containerContacto">
 
-            <h2 className="txtContacto">¿Nos ponemos en contacto?</h2>
-            <h3 className="txtLogoMail">Hacé click en el logo bajo este texto para copiar mi email</h3>
-            <button className="social-logo btnMail" onClick={copiarMail} aria-label="Copiar mail">
-                <Mail size={20} />
-            </button>
+            <div className="contactoInfo">
+                <h2 className="txtContacto">¿Nos ponemos en <span>contacto?</span></h2>
+                <h3 className="txtLogoMail">Hacé click en el botón para copiar mi email</h3>
+                <button type="button" className="social-logo btnMail" onClick={copiarMail}>
+                    <Mail size={20} />
+                    Copiar mail
+                </button>
+                <h3 className="txtForm">¡O podrías utilizar el formulario completando los datos y yo me pondré en contacto!</h3>
+            </div>
 
             {copiado && <span className="mailCopiado">¡Mail copiado!</span>}
 
-
-            <h3 className="txtForm">¡O podrías utilizar el formulario completando los datos y yo me pondré en contacto! </h3>
             <form className="contact-form" onSubmit={enviarMail}>
-                <label htmlFor="nombre">Nombre</label>
-                <input
-                    type="text"
-                    id="nombre"
-                    name="nombre"
-                    placeholder="Tu nombre"
-                    required
-                />
 
-                <label htmlFor="email">Correo electrónico</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Tu correo electrónico"
-                    required
-                />
+                <div className="form-header">
+                    <h2>Envíame un mensaje</h2>
+                    <p>
+                        Completá el formulario y te responderé
+                        a la brevedad.
+                    </p>
+                </div>
+
+                <div className="filaInputs">
+                    <div>
+                        <label htmlFor="nombre">Nombre</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Tu nombre"
+                            required
+                        />
+                    </div>
+
+                    <div>
+                        <label htmlFor="email">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="tu@mail.com"
+                            required
+                        />
+                    </div>
+                </div>
 
                 <label htmlFor="mensaje">Mensaje</label>
                 <textarea
                     id="mensaje"
                     name="mensaje"
                     placeholder="Escribí tu mensaje..."
-                    rows={5}
+                    rows={3}
                     required
                 />
 

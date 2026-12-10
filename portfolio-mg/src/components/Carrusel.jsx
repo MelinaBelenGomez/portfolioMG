@@ -20,11 +20,10 @@ function Carrusel({ imagenes }) {
 
 
     return (
-
         <div className="carrusel">
-            <button onClick={irAAnterior}>←</button>
+            {imagenes.length > 1 && <button onClick={irAAnterior} aria-label="Imagen anterior">←</button>}
             <img src={imagenes[indice].src} alt={imagenes[indice].alt} />
-            <button onClick={irASiguiente}>→</button>
+            {imagenes.length > 1 && <button onClick={irASiguiente} aria-label="Imagen siguiente">→</button>}
         </div>
     )
 }

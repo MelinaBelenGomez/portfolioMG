@@ -1,12 +1,12 @@
 import "./Footer.scss";
 
-function Footer({ cambiarSeccion }) {
+function Footer() {
     return (
         <footer className="footer">
-            <div>
-                <br />
-                <p>© 2026 Gomez Melina. Portfolio hecho a mano como proyecto personal</p>
-            </div>
+
+            <p>© {new Date().getFullYear()}  Gomez Melina.</p>
+
+            <p>Desarrollado con React, SCSS y ♡.</p>
 
         </footer>
     )

@@ -11,12 +11,12 @@
 }
 
 
-.imagenProyecto{
-    position:relative;
+.imagenProyecto {
+    position: relative;
 }
 
-.etiquetaDesarrollo{
-    position:absolute;
+.etiquetaDesarrollo {
+    position: absolute;
     top: 0.75rem;
     right: .75rem;
     background: $amarillo;
@@ -40,8 +40,8 @@
         font-size: 1.25rem;
     }
 
-    p{
-        margin:0;
+    p {
+        margin: 0;
         color: $texto-suave;
         line-height: 1.6;
     }
@@ -76,11 +76,13 @@
     a {
         display: flex;
         color: $texto-suave;
+        gap: 0.5rem; 
+        text-decoration: none; 
+        font-size: 0.9rem;
+        color: $texto-suave;
 
         &:hover {
             color: $amarillo;
         }
     }
 }
-
-

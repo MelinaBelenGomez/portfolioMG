@@ -24,9 +24,10 @@ function TarjetaProyecto({ titulo, tecnologias, descripcion, imagenes, enDesarro
                 <p>{descripcion}</p>
                 <div className="linksProyecto">
                     {demo && <a href={demo} target="_blank" aria-label="Ver demo">
+                        Ver Demo
                         <ScreenShare size={20} />
                     </a>}
-                    {repositorio && <a href={repositorio} target="_blank" aria-label="Ver Código">
+                    {repositorio && <a href={repositorio} target="_blank" aria-label="Ver Código"> Ver Código
                         <CodeXml size={20}/>
                         </a>}
                 </div>

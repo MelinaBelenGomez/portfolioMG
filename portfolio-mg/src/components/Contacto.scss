@@ -1,12 +1,17 @@
 @use '../styles/variables' as *;
 
 .containerContacto {
-    background-color: $negro-transparente;
+    background-color: $azul;
+
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(2, 1fr) 0.5fr 1fr;
-    padding: 1rem;
+    padding: 2rem 1rem;
+    gap: 1.5rem;
     align-items: center;
+
+    @media (min-width: 600px) {
+        background-color: $negro-transparente; // compu
+    }
 
     h2,
     h3 {
@@ -14,32 +19,53 @@
     }
 }
 
+/* bloque izquierdo: título, textos y botón */
+.contactoInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.2rem;
+    max-width: 30rem;
+    margin: 0 auto;
+
+    h2,
+    h3 {
+        margin: 0;
+    }
+}
+
 .txtContacto {
-    /**fila columna */
-    grid-area: 1 / 1 / 2 / 2;
+    font-size: clamp(2rem, 3.5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1;
+
+    span {
+        color: $lila;
+    }
 }
 
-.txtLogoMail {
-    grid-area: 2 / 1 / 3 / 2;
-}
-
+.txtLogoMail,
 .txtForm {
-    grid-area: 4 / 1 / 5 / 2;
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: $blanco;
 }
-
 
 
 .btnMail {
-    grid-area: 3 / 1 / 4 / 2;
-    justify-self: center;
-}
-
-.social-logo {
-
+    width: auto;
+    gap: 0.6rem;
+    padding: 0 1rem;
+    border: 1px solid $borde;
+    color: $blanco;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
 
     svg {
-        width: 1.8rem;
-        height: 1.8rem;
+        width: 1.4rem;
+        height: 1.4rem;
     }
 }
 
@@ -63,16 +89,52 @@
     color: $blanco;
 }
 
+.form-header {
+    h2 {
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    p {
+        font-size: 0.95rem;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.7);
+        margin: 0.3rem 0 0;
+        line-height: 1.5;
+    }
+}
+
+/* nombre y correo, uno al lado del otro */
+.filaInputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+
+    label {
+        display: block;
+        margin-bottom: 0.4rem;
+    }
+}
+
 .contact-form {
-    grid-area: 1 / 2 / 5 / 3;
     display: flex;
     flex-direction: column;
-    gap: 0.8rem;
+    gap: 0.7rem;
+
     width: 100%;
     max-width: 30rem;
     margin: 0 auto;
-    background: $azul-transparente;
-    border: 1px solid $borde;
+    padding: 1.5rem;
+    box-sizing: border-box;
+
+    background: rgba(30, 25, 50, 0.55);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(190, 150, 230, 0.5);
+    border-radius: 1.5rem;
+
+    box-shadow: 0 0 1.5rem rgba(220, 110, 125, 0.2);
 
     label {
         font-size: 0.9rem;
@@ -87,36 +149,88 @@
     textarea {
         width: 100%;
         box-sizing: border-box;
-        padding: 0.8rem;
-        border: 1px solid $borde;
-        border-radius: 0.5rem;
+        padding: 0.6rem 0.8rem;
+
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 0.7rem;
+
         font-family: inherit;
         font-size: 1rem;
-        background-color: $blanco;
+
+        background-color: rgba(255, 255, 255, 0.08);
+        color: $blanco;
+
+        transition: border-color 0.3s, box-shadow 0.3s;
+
+        &::placeholder {
+            color: rgba(255, 255, 255, 0.55);
+        }
 
         &:focus {
             outline: none;
             border-color: $lila;
+            box-shadow: 0 0 0.6rem rgba(170, 110, 220, 0.3);
         }
     }
 
     textarea {
         resize: vertical;
+        min-height: 6rem;
+    }
+
+    label {
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: $blanco;
     }
 
     button {
-        padding: 0.8rem;
-        margin-top: 0.5rem;
-        border: none;
-        border-radius: 0.5rem;
-        background-color: $lila;
+        padding: 0.7rem;
+        margin-top: 0.3rem;
+
+        border: 1px solid $lila;
+        border-radius: 0.7rem;
+
+        background: linear-gradient(135deg,
+                $lila,
+                #633c87);
+
         color: $blanco;
         font-size: 1rem;
+        font-weight: 600;
+
         cursor: pointer;
-        transition: background-color 0.3s ease;
+        transition: 0.3s ease;
 
         &:hover {
-            background-color: #79549e;
+            transform: translateY(-2px);
+            box-shadow: 0 0 1rem rgba(170, 110, 220, 0.4);
         }
+
+        &:active {
+            transform: translateY(0);
+        }
+    }
+}
+
+
+@media (max-width: 768px) {
+    .containerContacto {
+
+        grid-template-columns: 1fr;
+        padding: 2rem 5%;
+        gap: 1.5rem;
+    }
+
+    .contact-form {
+        padding: 1.2rem;
+    }
+
+    .filaInputs {
+        grid-template-columns: 1fr;
+    }
+
+    .txtContacto {
+        font-size: 2.2rem;
     }
 }
