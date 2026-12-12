@@ -9,7 +9,7 @@ function Proyectos() {
 
         <section id="proyectos">
             <h2>Mis <span>proyectos</span></h2>
-            <p> Una selección de proyectos desarrollados con diferentes tecnologías, que reflejan mis conocimientos en programación, diseño y resolución de problemas.</p>
+            <p className="introProyectos">Una selección de proyectos desarrollados con diferentes tecnologías, que reflejan mis conocimientos en programación, diseño y resolución de problemas.</p>
 
             <div className="contenedorGrandeProyectos">
                 {proyectos.map((proyecto) => (
