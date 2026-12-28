@@ -1,5 +1,7 @@
 import './SobreMi.scss'
 
+const tecnologias = ['Java', 'Spring Boot', 'SQL', 'React', 'JavaScript', 'HTML', 'CSS/SCSS', 'Git']
+
 function SobreMi({ cambiarSeccion }) {
     return (
         <section id="sobreMi" className="sobreMiBackground">
@@ -8,8 +10,12 @@ function SobreMi({ cambiarSeccion }) {
 
                 <div className="containerAvatarYTxt">
                     <img className="indexHeaderAvatar" src="/images/melinaGomezLogo.png" alt="Ilustración de Melina Gomez"></img>
-                    <p className="txtSobreMi">Soy desarrolladora web y construyo soluciones adaptables y funcionales con
-                        código limpio.</p>
+                    <p className="txtSobreMi">    Técnica en Informática con más de 6 años en IT. Combino experiencia
+                        en sistemas ERP y procesos de negocio con desarrollo en Java y web.</p>
+
+                    <ul className="tecnologias">
+                        {tecnologias.map((tec) => <li key={tec}>{tec}</li>)}
+                    </ul>
 
 
                     <div className='botonesDiv'>
@@ -42,24 +48,32 @@ function SobreMi({ cambiarSeccion }) {
     2.22 0 1.6-.01 2.89-.01 3.28 0 .32.22
     .69.83.57C20.57 21.8 24 17.3 24 12
     24 5.37 18.63 0 12 0z" />
+
                             </svg>
                         </a>
 
                         <a className="descargarCvBtn" href="/cv/CV - Gomez Melina_.pdf" download="CV-Melina-Gomez.pdf">Descargar CV </a>
 
                     </div>
-                    <a className="descargarCvBtn btnContacto" href="#contacto" onClick={() => cambiarSeccion('contacto')}>Contactame!</a>
-                    
+
+                    <div className="botonesDiv">
+                        <a className="descargarCvBtn" href="#proyectos" onClick={() => cambiarSeccion('proyectos')}>Ver proyectos</a>
+                        <a className="descargarCvBtn btnContacto" href="#contacto" onClick={() => cambiarSeccion('contacto')}>Contactame!</a>
+
+                    </div>
+
                 </div>
 
 
                 <div className="containerMiExperiencia">
                     <div className="divTrabajo">
-                        <img className="imgTrabajo" src="/images/aboutMeImg/workPNG.png" alt="Logo Trabajo" />
+                        <img className="imgTrabajo" src="/images/aboutMeImg/workPNG.png" alt="" />
+                        <h3>Experiencia</h3>
                         <p className="txtWork">Desarrolladora de software con conocimientos en Java, desarrollo web, programación orientada a objetos y bases de datos. Cuento con más de seis años de experiencia profesional en IT, principalmente en análisis funcional, sistemas ERP, SQL, gestión de requerimientos y pruebas de software.</p>
                     </div>
                     <div className="divEducacion">
                         <img className="imgEducacion" src="/images/aboutMeImg/eduPNG.png" alt="Logo Educación" />
+                        <h3>Educación</h3>
                         <p className="txtWork">Me recibí de Técnica Universitaria en Informática, graduada de la UNGS, donde aprendí a programar, diseñar bases de datos y desarrollar proyectos de software aplicando buenas prácticas de código limpio y metodologías ágiles, desde el análisis de requerimientos hasta su implementación. Complementé mi formación con un curso de desarrollo web y busco seguir ampliando mis conocimientos e incorporando nuevas tecnologías.</p>
                     </div>
                 </div>

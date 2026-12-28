@@ -37,6 +37,14 @@
         align-items: flex-start;
         padding-left: 1rem;
     }
+
+
+    .tecnologias {
+        color: $blanco;
+        padding-inline: 1rem;
+        justify-content: center;
+
+    }
 }
 
 
@@ -83,6 +91,7 @@
     flex-direction: column;
     align-items: center;
     gap: 1rem;
+    color: $blanco-transparente;
 
     @media (min-width: 600px) {
         flex-direction: row;
@@ -163,4 +172,3 @@
         transform: scale(1.03);
     }
 }
-
