@@ -9,7 +9,7 @@ function SobreMi({ cambiarSeccion }) {
             <div className="containerSobreMi">
 
                 <div className="containerAvatarYTxt">
-                    <img className="indexHeaderAvatar" src="/images/melinaGomezLogo.png" alt="Ilustración de Melina Gomez"></img>
+                    <img className="indexHeaderAvatar" src="/images/melinaGomezLogo.webp" alt="Ilustración de Melina Gomez"></img>
                     <p className="txtSobreMi">    Técnica en Informática con más de 6 años en IT. Combino experiencia
                         en sistemas ERP y procesos de negocio con desarrollo en Java y web.</p>
 

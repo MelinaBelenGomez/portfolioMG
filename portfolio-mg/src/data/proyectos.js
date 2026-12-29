@@ -5,10 +5,10 @@ const proyectos = [
         tecnologias: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Java', 'Spring Boot', 'Python', 'Supabase'],
         descripcion: 'FROZEN es una aplicación web desarrollada para gestionar y optimizar los procesos de producción de una PyME de frutas y hortalizas. Permite administrar materias primas, planificar órdenes de producción, realizar el seguimiento de sus etapas y consultar indicadores para facilitar la toma de decisiones.',
         imagenes: [
-            { src: '/images/carruselProyectos/pantallaPrincipalFrz.png', alt: 'Pantalla Principal Frozen' },
-            { src: '/images/carruselProyectos/inicioFrz.png', alt: 'Pantalla de inicio de Frozen' },
-            { src: '/images/carruselProyectos/1frz.png', alt: 'Pantalla  Frozen' },
-            { src: '/images/carruselProyectos/stockFrz.png', alt: 'Stock Frozen' }
+            { src: '/images/carruselProyectos/pantallaPrincipalFrz.webp', alt: 'Pantalla Principal Frozen' },
+            { src: '/images/carruselProyectos/inicioFrz.webp', alt: 'Pantalla de inicio de Frozen' },
+            { src: '/images/carruselProyectos/1frz.webp', alt: 'Pantalla  Frozen' },
+            { src: '/images/carruselProyectos/stockFrz.webp', alt: 'Stock Frozen' }
         ],
 
         enDesarrollo: false,
@@ -22,7 +22,7 @@ const proyectos = [
         tecnologias: ['Java', 'POO', 'GIT', 'Lógica de Negocio'],
         descripcion: 'Simulador de gestión de envíos desarrollado en Java, aplicando los cuatro pilares de la Programación Orientada a Objetos (POO). El sistema representa las operaciones de una empresa logística mediante clases, objetos y relaciones entre entidades, implementando lógica de negocio, herencia, polimorfismo y reutilización de código.',
         imagenes: [
-            { src: '/images/carruselProyectos/amazingIMG.png', alt: 'Amazing solo código' }
+            { src: '/images/carruselProyectos/amazingIMG.webp', alt: 'Amazing solo código' }
         ],
 
         enDesarrollo: false,
@@ -36,11 +36,11 @@ const proyectos = [
         tecnologias: ['Java', 'Java Swing', 'WindowBuilder'],
         descripcion: 'Juego de lógica 2048 desarrollado en Java, aplicando Programación Orientada a Objetos (POO) e interfaz gráfica con Swing. Implementa una cuadrícula interactiva de 4×4, movimientos mediante teclado, combinación de fichas, cálculo de puntuaciones y controles para reiniciar o deshacer movimientos.',
         imagenes: [
-            { src: '/images/carruselProyectos/2048Juego2.png', alt: '2048 Juego2' },
-            { src: '/images/carruselProyectos/2048Inicio.png', alt: '2048 Inicio' },
-            { src: '/images/carruselProyectos/2048Juego.png', alt: '2048 Juego' },
-            { src: '/images/carruselProyectos/2048win.png', alt: '2048 Win' },
-            { src: '/images/carruselProyectos/2048Lose.png', alt: '2048 Lose' }
+            { src: '/images/carruselProyectos/2048Juego2.webp', alt: '2048 Juego2' },
+            { src: '/images/carruselProyectos/2048Inicio.webp', alt: '2048 Inicio' },
+            { src: '/images/carruselProyectos/2048Juego.webp', alt: '2048 Juego' },
+            { src: '/images/carruselProyectos/2048win.webp', alt: '2048 Win' },
+            { src: '/images/carruselProyectos/2048Lose.webp', alt: '2048 Lose' }
         ],
 
         enDesarrollo: false,
@@ -54,10 +54,10 @@ const proyectos = [
         tecnologias: ['HTML5', 'CSS3', 'SASS/SCSS', 'Bootstrap 5'],
         descripcion: 'Sitio web institucional para una cafetería, desarrollado con un diseño responsive y una estructura de navegación multipágina. Incluye catálogo de productos, información del establecimiento, ubicaciones y formulario de contacto. Implementa estilos personalizados, animaciones, componentes interactivos y optimización SEO para mejorar la experiencia de usuario.',
         imagenes: [
-            { src: '/images/carruselProyectos/PeperinaInicioMobile.png', alt: 'Peperina Inicio' },
-            { src: '/images/carruselProyectos/peperinaMenu.png', alt: 'Peperina Menu' },
-            { src: '/images/carruselProyectos/peperinaMenu2.png', alt: 'Peperina Menu y desc' },
-            { src: '/images/carruselProyectos/peperinaContact.png', alt: 'Peperina Contacto' }
+            { src: '/images/carruselProyectos/PeperinaInicioMobile.webp', alt: 'Peperina Inicio' },
+            { src: '/images/carruselProyectos/peperinaMenu.webp', alt: 'Peperina Menu' },
+            { src: '/images/carruselProyectos/peperinaMenu2.webp', alt: 'Peperina Menu y desc' },
+            { src: '/images/carruselProyectos/peperinaContact.webp', alt: 'Peperina Contacto' }
         ],
 
         enDesarrollo: false,
@@ -72,7 +72,7 @@ const proyectos = [
         tecnologias: ['Assembly ARM', 'Linux', 'Git', 'GitHub'],
         descripcion: 'Juego del Ahorcado desarrollado en lenguaje ensamblador ARM, con interacción mediante consola. Implementa selección de palabras, validación de letras, control de intentos y detección de victorias y derrotas. Incluye un sistema de ranking de jugadores y una mecánica adicional de disparo mediante coordenadas, utilizando subrutinas y operaciones de bajo nivel.',
         imagenes: [
-            { src: '/images/carruselProyectos/Ahorcado1.png', alt: 'Ahorcado Código' }
+            { src: '/images/carruselProyectos/Ahorcado1.webp', alt: 'Ahorcado Código' }
         ],
 
         enDesarrollo: false,

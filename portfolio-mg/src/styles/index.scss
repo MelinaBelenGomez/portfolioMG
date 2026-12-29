@@ -22,7 +22,7 @@ body {
 
     @media (min-width: 600px) {
         background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-            url(/images/headerIndexBackground.jpg);
+            url(/images/headerIndexBackground.webp);
         background-size: cover;
         background-position: center;
         min-height: 100vh;
@@ -33,7 +33,7 @@ body {
 .indexHeader {
     /* el degradé oscuro hace que el texto se lea mejor sobre la foto */
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.514)),
-        url(/images/Background_mobile.png);
+        url(/images/Background_mobile.webp);
     background-size: cover;
     background-position: center;
     color: $blanco;
