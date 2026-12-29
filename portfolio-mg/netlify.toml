@@ -1,0 +1,9 @@
+# Configuración de Netlify. Pisa lo que esté cargado en la web de Netlify.
+# Las rutas son relativas a esta carpeta (portfolio-mg), que es el "Base directory".
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
