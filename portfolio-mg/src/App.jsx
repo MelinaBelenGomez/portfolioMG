@@ -2,12 +2,28 @@ import Header from './components/Header'
 import SobreMi from './components/SobreMi'
 import Proyectos from './components/Proyectos'
 import Contacto from './components/Contacto'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Footer from './components/Footer'
+
+const secciones = ['sobreMi', 'proyectos', 'contacto']
+
+function seccionDesdeUrl() {
+  const hash = window.location.hash.slice(1)
+  return secciones.includes(hash) ? hash : 'sobreMi'
+}
 
 function App() {
 
-  const [seccionActiva, setSeccionActiva] = useState('sobreMi')
+  const [seccionActiva, setSeccionActiva] = useState(seccionDesdeUrl)
+
+  useEffect(() => {
+    function alCambiarHash() {
+      setSeccionActiva(seccionDesdeUrl())
+      window.scrollTo(0, 0)
+    }
+    window.addEventListener('hashchange', alCambiarHash)
+    return () => window.removeEventListener('hashchange', alCambiarHash)
+  }, [])
 
   return (
     <>
@@ -27,17 +43,9 @@ function App() {
         </div>
 
         <Footer />
-
-
       </div>
-
-
-
-
     </>
-
   )
 }
-
 
 export default App

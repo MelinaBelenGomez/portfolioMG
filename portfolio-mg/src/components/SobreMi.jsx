@@ -10,7 +10,7 @@ function SobreMi({ cambiarSeccion }) {
 
                 <div className="containerAvatarYTxt">
                     <img className="indexHeaderAvatar" src="/images/melinaGomezLogo.webp" alt="Ilustración de Melina Gomez"></img>
-                    <p className="txtSobreMi">    Técnica en Informática con más de 6 años en IT. Combino experiencia
+                    <p className="txtSobreMi">Técnica en Informática con más de 6 años en IT. Combino experiencia
                         en sistemas ERP y procesos de negocio con desarrollo en Java y web.</p>
 
                     <ul className="tecnologias">
@@ -58,7 +58,7 @@ function SobreMi({ cambiarSeccion }) {
 
                     <div className="botonesDiv">
                         <a className="descargarCvBtn" href="#proyectos" onClick={() => cambiarSeccion('proyectos')}>Ver proyectos</a>
-                        <a className="descargarCvBtn btnContacto" href="#contacto" onClick={() => cambiarSeccion('contacto')}>Contactame!</a>
+                        <a className="descargarCvBtn btnContacto" href="#contacto" onClick={() => cambiarSeccion('contacto')}>¡Contactame!</a>
 
                     </div>
 
@@ -69,12 +69,14 @@ function SobreMi({ cambiarSeccion }) {
                     <div className="divTrabajo">
                         <img className="imgTrabajo" src="/images/aboutMeImg/workPNG.png" alt="" />
                         <h3>Experiencia</h3>
-                        <p className="txtWork">Desarrolladora de software con conocimientos en Java, desarrollo web, programación orientada a objetos y bases de datos. Cuento con más de seis años de experiencia profesional en IT, principalmente en análisis funcional, sistemas ERP, SQL, gestión de requerimientos y pruebas de software.</p>
+                        <p className="txtWork">Más de 6 años en IT trabajando en análisis funcional y sistemas ERP: relevamiento de requerimientos, consultas SQL y pruebas de software. Conozco el negocio detrás del código.</p>
                     </div>
                     <div className="divEducacion">
-                        <img className="imgEducacion" src="/images/aboutMeImg/eduPNG.png" alt="Logo Educación" />
+                        <img className="imgEducacion" src="/images/aboutMeImg/eduPNG.png" alt="" />
+
                         <h3>Educación</h3>
-                        <p className="txtWork">Me recibí de Técnica Universitaria en Informática, graduada de la UNGS, donde aprendí a programar, diseñar bases de datos y desarrollar proyectos de software aplicando buenas prácticas de código limpio y metodologías ágiles, desde el análisis de requerimientos hasta su implementación. Complementé mi formación con un curso de desarrollo web y busco seguir ampliando mis conocimientos e incorporando nuevas tecnologías.</p>
+                        <p className="txtWork">Técnica Universitaria en Informática (UNGS), con formación en programación, POO, bases de datos y metodologías ágiles. Complementé con un curso de desarrollo web y sigo sumando tecnologías.</p>
+
                     </div>
                 </div>
 

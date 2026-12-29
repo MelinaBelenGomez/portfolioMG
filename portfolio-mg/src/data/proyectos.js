@@ -18,11 +18,11 @@ const proyectos = [
 
     {
         id: 'amazing',
-        titulo: 'Backend Amazing',
-        tecnologias: ['Java', 'POO', 'GIT', 'Lógica de Negocio'],
+        titulo: 'Amazing - Sistema de gestión de envíos',
+        tecnologias: ['Java', 'GIT'],
         descripcion: 'Simulador de gestión de envíos desarrollado en Java, aplicando los cuatro pilares de la Programación Orientada a Objetos (POO). El sistema representa las operaciones de una empresa logística mediante clases, objetos y relaciones entre entidades, implementando lógica de negocio, herencia, polimorfismo y reutilización de código.',
         imagenes: [
-            { src: '/images/carruselProyectos/amazingIMG.webp', alt: 'Amazing solo código' }
+            { src: '/images/carruselProyectos/amazingIMG.webp', alt: 'Código Java del sistema de envíos Amazing' }
         ],
 
         enDesarrollo: false,
@@ -69,7 +69,7 @@ const proyectos = [
     {
         id: 'ahorcado',
         titulo: 'Juego Ahorcado (Assembler)',
-        tecnologias: ['Assembly ARM', 'Linux', 'Git', 'GitHub'],
+        tecnologias: ['Assembly ARM', 'Linux', 'GitHub'],
         descripcion: 'Juego del Ahorcado desarrollado en lenguaje ensamblador ARM, con interacción mediante consola. Implementa selección de palabras, validación de letras, control de intentos y detección de victorias y derrotas. Incluye un sistema de ranking de jugadores y una mecánica adicional de disparo mediante coordenadas, utilizando subrutinas y operaciones de bajo nivel.',
         imagenes: [
             { src: '/images/carruselProyectos/Ahorcado1.webp', alt: 'Ahorcado Código' }

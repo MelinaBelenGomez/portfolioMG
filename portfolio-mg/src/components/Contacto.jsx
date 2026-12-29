@@ -6,16 +6,23 @@ function Contacto() {
     const [copiado, setCopiado] = useState(false)
     const [enviado, setEnviado] = useState(false)
     const [error, setError] = useState(false)
+    const [errorCopia, setErrorCopia] = useState(false)
+    const [enviando, setEnviando] = useState(false)
 
-    function copiarMail() {
-        // el mail está codificado para que no lo lean los bots; atob lo decodifica
-        navigator.clipboard.writeText(atob('bWVsaW5hYmVsZW5nb21lekBnbWFpbC5jb20='))
-        setCopiado(true)
-        setTimeout(() => setCopiado(false), 2000)
+    async function copiarMail() {
+        try {
+            await navigator.clipboard.writeText(atob('bWVsaW5hYmVsZW5nb21lekBnbWFpbC5jb20='))
+            setCopiado(true)
+            setTimeout(() => setCopiado(false), 2000)
+        } catch {
+            setErrorCopia(true)
+            setTimeout(() => setErrorCopia(false), 3000)
+        }
     }
     async function enviarMail(e) {
         e.preventDefault()
         const formulario = e.target
+        setEnviando(true)
 
         try {
             const respuesta = await fetch('https://formspree.io/f/xkjreygy', {
@@ -36,6 +43,9 @@ function Contacto() {
             setError(true)
             setTimeout(() => setError(false), 3000)
         }
+        finally {
+            setEnviando(false)
+        }
     }
 
     return (
@@ -52,6 +62,7 @@ function Contacto() {
             </div>
 
             {copiado && <span className="mailCopiado">¡Mail copiado!</span>}
+            {errorCopia && <span className="mailCopiado mailError">No se pudo copiar el mail. Podés usar el formulario.</span>}
 
             <form className="contact-form" onSubmit={enviarMail}>
 
@@ -96,7 +107,9 @@ function Contacto() {
                     required
                 />
 
-                <button type="submit">Enviar</button>
+                <button type="submit" disabled={enviando}>
+                    {enviando ? 'Enviando...' : 'Enviar'}
+                </button>
                 {enviado && <span className="mailCopiado">¡Mail enviado!</span>}
                 {error && <span className="mailCopiado mailError">No se pudo enviar el mensaje. Por favor, intentá de nuevo o copiá mi mail.</span>}
 

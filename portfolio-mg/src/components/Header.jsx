@@ -4,7 +4,7 @@ function Header({ cambiarSeccion }) {
             <div className="headerTop">
                 <div className="headerTitulos">
                     <h1 className="indexHeaderH1">Melina Gomez</h1>
-                    <p className="indexHeaderSubtitulo">Desarrolladora Web</p>
+                    <p className="indexHeaderSubtitulo">Desarrolladora de Software</p>
                 </div>
 
                 <nav className="linksInicio">
